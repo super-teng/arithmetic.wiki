@@ -1,5 +1,6 @@
 prim 算法
-`package prim算法;
+`
+package prim算法;
 
 /*
  * 思路：把图分成了两个集合，第一个集合是U第二个是V。初始状态U中只有一个节点V0,V中存储着除
