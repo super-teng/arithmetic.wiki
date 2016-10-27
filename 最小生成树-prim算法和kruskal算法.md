@@ -1,19 +1,11 @@
 prim 算法
+
+
 `
-package prim算法;
 
-/*
- * 思路：把图分成了两个集合，第一个集合是U第二个是V。初始状态U中只有一个节点V0,V中存储着除
- * V0之外的所有节点，在V中找出与U中节点相连接权值最小的节点，并存入到prims数组中，并把该节点
- * 存入我们的U中，最终V中节点全部查询完毕算法结束
- * 为配合实现这一思路，我们需要一个lowcost数组来存储当前的权值，也就是V中节点与U中节点相连接
- * 最小的权值。当lowcost中值为0的时候说明当前这个节点已经被传入到了U集合中则不用再继续进行
- * 判断了
- */
-public class Main {
 
+        public class Main {
 	private int[] lowcost;// 存储U到V中节点最小的权值
-
 	private static final int MAX = Integer.MAX_VALUE; // 当没有权值时赋予的无穷大
 
 	private int[] mst;// 当前的辅助标识节点，标识当前<v,w>中起始节点的索引是什么
@@ -81,17 +73,17 @@ public class Main {
 				{ MAX, 12, 8, 21, MAX, MAX, MAX, MAX, 0 } };
 		Main m = new Main();
 		m.prim(graph,0);
-	}
-}
+	}}
+
 `
 
 krukal算法
 
-`package krukal算法;
+`
 
-public class Main {
+
+        public class Main {
 	private static final int MAX = Integer.MAX_VALUE; //表示当前两点不相连
-
 	public static void main(String[] args){
 		int[][] graph = new int[][] {
 				{ MAX, 10, MAX, MAX, MAX, 11, MAX, MAX, MAX },
@@ -187,6 +179,5 @@ public class Main {
 			}
 		}
 		System.out.println("最小权值为: "+sum);
-	}
-}
+	}}
 `
