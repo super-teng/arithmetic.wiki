@@ -1,5 +1,5 @@
 prim 算法
-package prim算法;
+`package prim算法;
 
 /*
  * 思路：把图分成了两个集合，第一个集合是U第二个是V。初始状态U中只有一个节点V0,V中存储着除
@@ -82,10 +82,11 @@ public class Main {
 		m.prim(graph,0);
 	}
 }
+`
 
 krukal算法
 
-package krukal算法;
+`package krukal算法;
 
 public class Main {
 	private static final int MAX = Integer.MAX_VALUE; //表示当前两点不相连
@@ -187,3 +188,4 @@ public class Main {
 		System.out.println("最小权值为: "+sum);
 	}
 }
+`
